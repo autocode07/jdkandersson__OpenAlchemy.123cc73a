@@ -1,0 +1,9 @@
+Division:
+  ...
+  x-foreign-key-column: name
+Employee:
+  ...
+  properties:
+    ...
+    division:
+      "$ref": "#/components/schemas/Division"

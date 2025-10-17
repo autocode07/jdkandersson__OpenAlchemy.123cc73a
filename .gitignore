@@ -1,0 +1,16 @@
+.coverage
+.coverage.*
+.DS_Store
+.mypy_cache/
+.pytest_cache/
+.tox/
+.vscode/
+*.egg-info/
+*.pyc
+*.pyo
+build/
+dist/
+htmlcov/
+venv
+coverage.xml
+docs/source/_*
